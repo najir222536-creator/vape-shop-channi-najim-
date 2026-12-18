@@ -34,9 +34,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   const pageUrl = `${SEO_CONFIG.siteUrl}/contact`;
-  const whatsappHref = buildWhatsAppUrl(
-    "Hi Vape Shop Chennai, I want to check stock and place an express order."
-  );
+  const waText = "Hi Vape Shop Chennai, I want to check stock and place an express order.";
+  const whatsappHref = buildWhatsAppUrl(waText);
 
   const jsonLd: Graph = {
     "@context": "https://schema.org",
@@ -116,27 +115,30 @@ export default function ContactPage() {
                 <div className="mt-4 flex flex-wrap items-center gap-3">
                   <a
                     href={whatsappHref}
-                    target={whatsappHref.startsWith("http") ? "_blank" : undefined}
-                    rel={
-                      whatsappHref.startsWith("http")
-                        ? "noopener noreferrer"
-                        : undefined
-                    }
+                    data-whatsapp-link=""
+                    data-whatsapp-text={waText}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-4 py-2.5 text-xs font-extrabold text-zinc-950 transition hover:bg-yellow-300"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     Chat on WhatsApp
                   </a>
-                  {SEO_CONFIG.businessPhone && (
-                    <a
-                      href={`tel:${SEO_CONFIG.businessPhone}`}
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-2.5 text-xs font-bold text-zinc-200 hover:border-yellow-400/60 hover:text-yellow-400"
-                    >
-                      <Phone className="h-3.5 w-3.5 text-yellow-400" aria-hidden="true" />
-                      {SEO_CONFIG.businessPhone}
-                    </a>
-                  )}
+                  <a
+                    href={`tel:${SEO_CONFIG.businessPhone}`}
+                    data-phone-link=""
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-2.5 text-xs font-bold text-zinc-200 hover:border-yellow-400/60 hover:text-yellow-400"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-yellow-400" aria-hidden="true" />
+                    <span data-phone="">{SEO_CONFIG.displayPhone}</span>
+                  </a>
                 </div>
+                <p className="mt-3 text-xs text-zinc-400">
+                  Direct Helpline:{" "}
+                  <strong className="text-white" data-phone="">
+                    {SEO_CONFIG.displayPhone}
+                  </strong>
+                </p>
               </div>
 
               {/* Chennai Service Coverage */}

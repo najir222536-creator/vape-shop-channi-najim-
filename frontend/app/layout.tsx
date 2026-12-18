@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { SEO_CONFIG } from "@/config/seo";
 import "./globals.css";
 
@@ -69,6 +70,11 @@ export default function RootLayout({
     <html lang={SEO_CONFIG.language} className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-zinc-950 text-zinc-50 font-sans">
         {children}
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-chennai-najir"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

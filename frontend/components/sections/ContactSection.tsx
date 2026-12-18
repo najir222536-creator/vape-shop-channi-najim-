@@ -1,10 +1,9 @@
-import { Clock, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
+import { Clock, MapPin, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 import { buildWhatsAppUrl, SEO_CONFIG } from "@/config/seo";
 
 export function ContactSection() {
-  const whatsappHref = buildWhatsAppUrl(
-    "Hi Vape Shop Chennai, I want to place an express order in Chennai."
-  );
+  const waText = "Hi Vape Shop Chennai, I want to place an express order in Chennai.";
+  const whatsappHref = buildWhatsAppUrl(waText);
 
   return (
     <section
@@ -50,16 +49,22 @@ export function ContactSection() {
             <div className="flex flex-col gap-3 lg:col-span-4 lg:items-end">
               <a
                 href={whatsappHref}
-                target={whatsappHref.startsWith("http") ? "_blank" : undefined}
-                rel={
-                  whatsappHref.startsWith("http")
-                    ? "noopener noreferrer"
-                    : undefined
-                }
+                data-whatsapp-link=""
+                data-whatsapp-text={waText}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-yellow-400 px-6 py-4 text-sm font-extrabold text-zinc-950 shadow-[0_0_24px_rgba(250,204,21,0.28)] transition hover:bg-yellow-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-400 lg:w-auto"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 Order Now on WhatsApp
+              </a>
+              <a
+                href={`tel:${SEO_CONFIG.businessPhone}`}
+                data-phone-link=""
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900 px-5 py-2.5 text-xs font-bold text-zinc-200 transition hover:border-yellow-400/60 hover:text-yellow-400 lg:w-auto"
+              >
+                <Phone className="h-3.5 w-3.5 text-yellow-400" aria-hidden="true" />
+                Call: <span data-phone="">{SEO_CONFIG.displayPhone}</span>
               </a>
               <p className="text-center text-[11px] text-zinc-400 lg:text-right">
                 Plain discreet packaging • Zero hidden charges

@@ -147,9 +147,8 @@ export function ProductCatalog() {
         ) : (
           <div className="mt-6 grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
             {filteredProducts.map((product, idx) => {
-              const orderHref = buildWhatsAppUrl(
-                `Hi Vape Shop Chennai, I want to order ${product.name} (₹${product.priceInr}).`
-              );
+              const waText = `Hi Vape Shop Chennai, I want to order ${product.name} (₹${product.priceInr}).`;
+              const orderHref = buildWhatsAppUrl(waText);
 
               return (
                 <article
@@ -216,14 +215,10 @@ export function ProductCatalog() {
                     <div className="mt-2 grid grid-cols-1 gap-1.5 sm:mt-2.5 sm:grid-cols-5">
                       <a
                         href={orderHref}
-                        target={
-                          orderHref.startsWith("http") ? "_blank" : undefined
-                        }
-                        rel={
-                          orderHref.startsWith("http")
-                            ? "noopener noreferrer"
-                            : undefined
-                        }
+                        data-whatsapp-link=""
+                        data-whatsapp-text={waText}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center justify-center gap-1 rounded-lg bg-yellow-400 px-2 py-1.5 text-[10px] font-extrabold text-zinc-950 transition hover:bg-yellow-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-400 sm:col-span-3 sm:px-2.5 sm:py-2 sm:text-[11px]"
                       >
                         <MessageCircle

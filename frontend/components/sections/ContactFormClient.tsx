@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Send } from "lucide-react";
-import { buildWhatsAppUrl } from "@/config/seo";
 import { CHENNAI_HUBS } from "@/data/content";
 
 export function ContactFormClient({ initialArea }: { initialArea?: string }) {
@@ -28,10 +27,11 @@ export function ContactFormClient({ initialArea }: { initialArea?: string }) {
       .join("\n");
 
     setPreparedMsg(message);
-    const url = buildWhatsAppUrl(message);
-    if (url.startsWith("http")) {
-      window.open(url, "_blank", "noopener,noreferrer");
-    }
+    const liveEl = document.querySelector("[data-phone]");
+    const liveDigits = (liveEl?.textContent || "").replace(/\D/g, "");
+    const activeWa = liveDigits.length === 10 ? `91${liveDigits}` : liveDigits.length >= 11 ? liveDigits : "919358279628";
+    const url = `https://wa.me/${activeWa}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
   };
 
   return (

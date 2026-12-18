@@ -78,9 +78,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
   }
 
   const related = getRelatedProducts(product, 4);
-  const whatsappHref = buildWhatsAppUrl(
-    `Hi Vape Shop Chennai, I want to order ${product.name} (₹${product.priceInr.toLocaleString("en-IN")}).`
-  );
+  const waText = `Hi Vape Shop Chennai, I want to order ${product.name} (₹${product.priceInr.toLocaleString("en-IN")}).`;
+  const whatsappHref = buildWhatsAppUrl(waText);
   const productUrl = `${SEO_CONFIG.siteUrl}/products/${product.slug}`;
 
   const jsonLd: Graph = {
@@ -258,12 +257,10 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <div className="mt-7 flex flex-wrap items-center gap-3.5">
                   <a
                     href={whatsappHref}
-                    target={whatsappHref.startsWith("http") ? "_blank" : undefined}
-                    rel={
-                      whatsappHref.startsWith("http")
-                        ? "noopener noreferrer"
-                        : undefined
-                    }
+                    data-whatsapp-link=""
+                    data-whatsapp-text={waText}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-6 py-3.5 text-sm font-extrabold text-zinc-950 shadow-[0_0_24px_rgba(250,204,21,0.28)] transition hover:bg-yellow-300"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />

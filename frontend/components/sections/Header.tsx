@@ -18,9 +18,8 @@ const NAV_LINKS = [
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const whatsappHref = buildWhatsAppUrl(
-    "Hi Vape Shop Chennai, I would like to place an express order."
-  );
+  const whatsappText = "Hi Vape Shop Chennai, I would like to place an express order.";
+  const whatsappHref = buildWhatsAppUrl(whatsappText);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-zinc-800/90 bg-zinc-950/95 backdrop-blur-md">
@@ -83,8 +82,10 @@ export function Header() {
           </Link>
           <a
             href={whatsappHref}
-            target={whatsappHref.startsWith("http") ? "_blank" : undefined}
-            rel={whatsappHref.startsWith("http") ? "noopener noreferrer" : undefined}
+            data-whatsapp-link=""
+            data-whatsapp-text={whatsappText}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-4 py-2.5 text-sm font-bold text-zinc-950 shadow-[0_0_20px_rgba(250,204,21,0.25)] transition hover:bg-yellow-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-400"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -123,8 +124,10 @@ export function Header() {
             ))}
             <a
               href={whatsappHref}
-              target={whatsappHref.startsWith("http") ? "_blank" : undefined}
-              rel={whatsappHref.startsWith("http") ? "noopener noreferrer" : undefined}
+              data-whatsapp-link=""
+              data-whatsapp-text={whatsappText}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-yellow-400 px-4 py-3 text-sm font-bold text-zinc-950"
             >

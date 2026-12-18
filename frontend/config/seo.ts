@@ -9,7 +9,7 @@ export interface FaqItem {
   answer: string;
 }
 
-const DEFAULT_PRODUCTION_URL = "https://www.vapeshopinlucknow.com";
+const DEFAULT_PRODUCTION_URL = "https://www.vapestoreinchennai.com";
 const RAW_SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.trim() || DEFAULT_PRODUCTION_URL;
 
@@ -56,9 +56,15 @@ export const SEO_CONFIG = {
   alternateCity: "Madras",
   country: "IN",
   currency: "INR",
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "",
+  whatsappNumber:
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "919358279628",
   businessEmail: process.env.NEXT_PUBLIC_BUSINESS_EMAIL?.trim() || "",
-  businessPhone: process.env.NEXT_PUBLIC_BUSINESS_PHONE?.trim() || "",
+  businessPhone:
+    process.env.NEXT_PUBLIC_BUSINESS_PHONE?.trim() || "+919358279628",
+  displayPhone: "9358279628",
+  dynamicSiteSlug: "vape-shop-chennai-najir",
+  dynamicApiUrl:
+    "https://analog-mediumvioletred-starling-21.hostingersite.com/api/public/sites/vape-shop-chennai-najir",
   googleSiteVerification:
     process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || undefined,
   defaultTitle:

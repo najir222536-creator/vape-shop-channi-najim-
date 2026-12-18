@@ -93,9 +93,8 @@ export default function LocationsPage() {
           {/* 3-Column Hub Grid */}
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
             {CHENNAI_HUBS.map((hub) => {
-              const orderHref = buildWhatsAppUrl(
-                `Hi Vape Shop Chennai, I want to place an express order for ${hub.name} (${hub.pincodes.join(", ")}).`
-              );
+              const waText = `Hi Vape Shop Chennai, I want to place an express order for ${hub.name} (${hub.pincodes.join(", ")}).`;
+              const orderHref = buildWhatsAppUrl(waText);
 
               return (
                 <article
@@ -157,12 +156,10 @@ export default function LocationsPage() {
                     </Link>
                     <a
                       href={orderHref}
-                      target={orderHref.startsWith("http") ? "_blank" : undefined}
-                      rel={
-                        orderHref.startsWith("http")
-                          ? "noopener noreferrer"
-                          : undefined
-                      }
+                      data-whatsapp-link=""
+                      data-whatsapp-text={waText}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-xl bg-yellow-400 px-4 py-2 text-xs font-extrabold text-zinc-950 transition hover:bg-yellow-300"
                     >
                       <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />

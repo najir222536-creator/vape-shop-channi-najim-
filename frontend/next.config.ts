@@ -12,8 +12,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "vapeshopinlucknow.com" }],
-        destination: "https://www.vapeshopinlucknow.com/:path*",
+        has: [{ type: "host", value: "vapestoreinchennai.com" }],
+        destination: "https://www.vapestoreinchennai.com/:path*",
         permanent: true,
       },
     ];
