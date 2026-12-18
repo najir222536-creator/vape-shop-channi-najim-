@@ -26,10 +26,10 @@ export function Footer() {
           <div className="lg:col-span-4">
             <Link href="/" className="inline-block">
               <Image
-                src="/logo-vape-shop-chennai.jpg"
+                src="/logo-vape-shop-chennai.webp"
                 alt="Vape Shop Chennai — 100% Authentic Vapes & 30-Min Express Delivery"
-                width={2000}
-                height={666}
+                width={800}
+                height={266}
                 className="h-11 w-auto object-contain"
               />
             </Link>

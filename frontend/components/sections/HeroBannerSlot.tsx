@@ -13,31 +13,31 @@ interface BannerSlide {
 
 const DESKTOP_BANNERS: BannerSlide[] = [
   {
-    src: "/IGET Premium Vape Showcase (1).png",
+    src: "/banners/iget-desktop-banner.webp",
     alt: "iGET 10000 Puffs Authentic Disposable Vape Showcase — 30-Min Express Delivery in Chennai",
-    width: 1983,
-    height: 793,
+    width: 1600,
+    height: 640,
   },
   {
-    src: "/Premium VOOPOO Vaping Showcase.png",
+    src: "/banners/voopoo-desktop-banner.webp",
     alt: "VOOPOO Argus and VMATE Authentic Pod Systems — Same-Day Vape Delivery in Chennai",
-    width: 2120,
-    height: 742,
+    width: 1600,
+    height: 560,
   },
 ];
 
 const MOBILE_BANNERS: BannerSlide[] = [
   {
-    src: "/IGET Glossy Neon Product Showcase.png",
+    src: "/banners/iget-mobile-banner.webp",
     alt: "iGET Glossy Neon Edition Disposable Vapes — 100% Original QR Verified in Chennai",
-    width: 1111,
-    height: 1416,
+    width: 900,
+    height: 1147,
   },
   {
-    src: "/VOOPOO Premium Vape Showcase.png",
+    src: "/banners/voopoo-mobile-banner.webp",
     alt: "VOOPOO Premium Vape Kits and Pod Systems — Express Delivery Across Chennai",
-    width: 1112,
-    height: 1415,
+    width: 900,
+    height: 1145,
   },
 ];
 

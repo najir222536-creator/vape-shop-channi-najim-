@@ -52,10 +52,10 @@ export function Header() {
           className="flex items-center rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-400"
         >
           <Image
-            src="/logo-vape-shop-chennai.jpg"
+            src="/logo-vape-shop-chennai.webp"
             alt="Vape Shop Chennai — 100% Authentic Vapes & 30-Min Express Delivery"
-            width={2000}
-            height={666}
+            width={800}
+            height={266}
             priority
             className="h-10 w-auto object-contain sm:h-11"
           />

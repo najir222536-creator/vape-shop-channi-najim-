@@ -13,17 +13,21 @@ import {
 
 type FilterOption = "All" | ProductCategory;
 
+const CATEGORY_COUNTS: Record<string, number> = {
+  All: PRODUCTS.length,
+  ...Object.fromEntries(
+    PRODUCT_CATEGORIES.map((cat) => [
+      cat,
+      PRODUCTS.filter((p) => p.category === cat).length,
+    ])
+  ),
+};
+
+const FILTER_TABS: FilterOption[] = ["All", ...PRODUCT_CATEGORIES];
+
 export function ProductCatalog() {
   const [activeCategory, setActiveCategory] = useState<FilterOption>("All");
   const [query, setQuery] = useState("");
-
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = { All: PRODUCTS.length };
-    for (const cat of PRODUCT_CATEGORIES) {
-      counts[cat] = PRODUCTS.filter((p) => p.category === cat).length;
-    }
-    return counts;
-  }, []);
 
   const filteredProducts = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -40,8 +44,6 @@ export function ProductCatalog() {
       );
     });
   }, [activeCategory, query]);
-
-  const filterTabs: FilterOption[] = ["All", ...PRODUCT_CATEGORIES];
 
   return (
     <section
@@ -95,7 +97,7 @@ export function ProductCatalog() {
           role="tablist"
           aria-label="Filter products by category"
         >
-          {filterTabs.map((tab) => {
+          {FILTER_TABS.map((tab) => {
             const isActive = activeCategory === tab;
             return (
               <button
@@ -118,7 +120,7 @@ export function ProductCatalog() {
                       : "bg-zinc-800 text-zinc-400"
                   }`}
                 >
-                  {categoryCounts[tab] ?? 0}
+                  {CATEGORY_COUNTS[tab] ?? 0}
                 </span>
               </button>
             );
@@ -144,7 +146,7 @@ export function ProductCatalog() {
           </div>
         ) : (
           <div className="mt-6 grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
-            {filteredProducts.map((product) => {
+            {filteredProducts.map((product, idx) => {
               const orderHref = buildWhatsAppUrl(
                 `Hi Vape Shop Chennai, I want to order ${product.name} (₹${product.priceInr}).`
               );
@@ -175,6 +177,7 @@ export function ProductCatalog() {
                         alt={product.alt}
                         width={400}
                         height={300}
+                        loading={idx < 8 ? "eager" : "lazy"}
                         sizes="(max-width: 1024px) 50vw, 25vw"
                         className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                       />

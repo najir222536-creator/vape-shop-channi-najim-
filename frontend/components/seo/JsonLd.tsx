@@ -20,9 +20,9 @@ export function JsonLd() {
         url: siteUrl,
         logo: {
           "@type": "ImageObject",
-          url: `${siteUrl}/logo-vape-shop-chennai.jpg`,
-          width: "2000",
-          height: "666",
+          url: `${siteUrl}/logo-vape-shop-chennai.webp`,
+          width: "800",
+          height: "266",
         },
       },
       {

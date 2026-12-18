@@ -66,7 +66,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Grape Energy",
     priceInr: 1399,
     mrpInr: 1800,
-    image: "/product1/1.jpg",
+    image: "/product1/1.webp",
   },
   {
     id: 2,
@@ -78,7 +78,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Assorted Flavors",
     priceInr: 2599,
     mrpInr: 3400,
-    image: "/product1/2.jpg",
+    image: "/product1/2.webp",
   },
   {
     id: 3,
@@ -90,7 +90,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Pineapple Lime",
     priceInr: 2399,
     mrpInr: 3000,
-    image: "/product1/3.jpg",
+    image: "/product1/3.webp",
   },
   {
     id: 4,
@@ -102,7 +102,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Multiple Flavors",
     priceInr: 1699,
     mrpInr: 2200,
-    image: "/product1/4.jpg",
+    image: "/product1/4.webp",
   },
   {
     id: 5,
@@ -114,7 +114,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Aegis Boost 2 Kit",
     priceInr: 4499,
     mrpInr: 5500,
-    image: "/product1/5.jpg",
+    image: "/product1/5.webp",
   },
   {
     id: 6,
@@ -126,7 +126,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Assorted Flavors",
     priceInr: 1399,
     mrpInr: 1950,
-    image: "/product1/6.jpg",
+    image: "/product1/6.webp",
   },
   {
     id: 7,
@@ -138,7 +138,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Assorted Flavors",
     priceInr: 1299,
     mrpInr: 1800,
-    image: "/product1/7.jpg",
+    image: "/product1/7.webp",
   },
   {
     id: 8,
@@ -150,7 +150,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Drag + VMATE Bundle",
     priceInr: 4400,
     mrpInr: 5500,
-    image: "/product1/8.jpg",
+    image: "/product1/8.webp",
   },
   {
     id: 9,
@@ -162,7 +162,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Top Fill V2 Cartridges",
     priceInr: 1500,
     mrpInr: 1999,
-    image: "/product1/9.jpg",
+    image: "/product1/9.webp",
   },
   {
     id: 10,
@@ -174,7 +174,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Special Value Double Pack",
     priceInr: 2499,
     mrpInr: 3400,
-    image: "/product1/10.jpg",
+    image: "/product1/10.webp",
   },
   {
     id: 11,
@@ -186,7 +186,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Classic Matte Finishes",
     priceInr: 2600,
     mrpInr: 3300,
-    image: "/product1/11.jpg",
+    image: "/product1/11.webp",
   },
   {
     id: 12,
@@ -198,7 +198,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "KOKO Square Edition",
     priceInr: 3099,
     mrpInr: 3900,
-    image: "/product1/12.jpg",
+    image: "/product1/12.webp",
   },
   {
     id: 13,
@@ -210,7 +210,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Space Grey / Midnight Black",
     priceInr: 3199,
     mrpInr: 4000,
-    image: "/product1/13.jpg",
+    image: "/product1/13.webp",
   },
   {
     id: 14,
@@ -222,7 +222,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Original G3 Edition",
     priceInr: 2699,
     mrpInr: 3400,
-    image: "/product1/14.jpg",
+    image: "/product1/14.webp",
   },
   {
     id: 15,
@@ -234,7 +234,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Assorted Flavors",
     priceInr: 2499,
     mrpInr: 3200,
-    image: "/product1/15.jpg",
+    image: "/product1/15.webp",
   },
   {
     id: 16,
@@ -246,7 +246,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Original Classic Edition",
     priceInr: 2699,
     mrpInr: 3400,
-    image: "/product1/16.jpg",
+    image: "/product1/16.webp",
   },
   {
     id: 17,
@@ -258,7 +258,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Pro Starter Kit",
     priceInr: 3299,
     mrpInr: 4200,
-    image: "/product1/17.jpg",
+    image: "/product1/17.webp",
   },
   {
     id: 18,
@@ -270,7 +270,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Double Flavour Edition",
     priceInr: 2499,
     mrpInr: 3200,
-    image: "/product1/18.jpg",
+    image: "/product1/18.webp",
   },
   {
     id: 19,
@@ -282,7 +282,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Armour G Series",
     priceInr: 4499,
     mrpInr: 5500,
-    image: "/product1/19.jpg",
+    image: "/product1/19.webp",
   },
   {
     id: 20,
@@ -294,7 +294,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Priv N19 Tank Kit",
     priceInr: 3399,
     mrpInr: 4200,
-    image: "/product1/20.jpg",
+    image: "/product1/20.webp",
   },
   {
     id: 21,
@@ -306,7 +306,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Phantom Gold / Black",
     priceInr: 3199,
     mrpInr: 3999,
-    image: "/product1/21.jpg",
+    image: "/product1/21.webp",
   },
   {
     id: 22,
@@ -318,7 +318,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Classic Tobacco",
     priceInr: 1499,
     mrpInr: 1900,
-    image: "/product1/22.jpg",
+    image: "/product1/22.webp",
   },
   {
     id: 23,
@@ -330,7 +330,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Full Colour Edition",
     priceInr: 3299,
     mrpInr: 4200,
-    image: "/product1/23.jpg",
+    image: "/product1/23.webp",
   },
   {
     id: 24,
@@ -342,7 +342,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Emerald / Gold / Rose Pink",
     priceInr: 3199,
     mrpInr: 4000,
-    image: "/product1/24.jpg",
+    image: "/product1/24.webp",
   },
   {
     id: 25,
@@ -354,7 +354,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Watermelon & Blueberry Ice",
     priceInr: 2599,
     mrpInr: 3400,
-    image: "/product1/25.jpg",
+    image: "/product1/25.webp",
   },
   {
     id: 26,
@@ -690,7 +690,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Blueberry Raspberry Ice",
     priceInr: 2700,
     mrpInr: 3500,
-    image: "/product2/1.png",
+    image: "/product2/1.webp",
   },
   {
     id: 54,
@@ -702,7 +702,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Blue Razz / Miami Mint",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/2.png",
+    image: "/product2/2.webp",
   },
   {
     id: 55,
@@ -714,7 +714,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Cherry Berry Ice",
     priceInr: 2700,
     mrpInr: 3500,
-    image: "/product2/3.png",
+    image: "/product2/3.webp",
   },
   {
     id: 56,
@@ -726,7 +726,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Blueberry Ice",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/4.png",
+    image: "/product2/4.webp",
   },
   {
     id: 57,
@@ -738,7 +738,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Strawberry Kiwi & Watermelon",
     priceInr: 2700,
     mrpInr: 3500,
-    image: "/product2/5.png",
+    image: "/product2/5.webp",
   },
   {
     id: 58,
@@ -750,7 +750,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Blue Razz Ice",
     priceInr: 2000,
     mrpInr: 2600,
-    image: "/product2/6.png",
+    image: "/product2/6.webp",
   },
   {
     id: 59,
@@ -762,7 +762,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Original & Blue Monster",
     priceInr: 2700,
     mrpInr: 3500,
-    image: "/product2/7.png",
+    image: "/product2/7.webp",
   },
   {
     id: 60,
@@ -774,7 +774,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Strawberry Raspberry",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/8.png",
+    image: "/product2/8.webp",
   },
   {
     id: 61,
@@ -786,7 +786,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Prime Flagship Edition",
     priceInr: 22500,
     mrpInr: 26000,
-    image: "/product2/9.png",
+    image: "/product2/9.webp",
   },
   {
     id: 62,
@@ -798,7 +798,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Slate Blue",
     priceInr: 12500,
     mrpInr: 15000,
-    image: "/product2/10.png",
+    image: "/product2/10.webp",
   },
   {
     id: 63,
@@ -810,7 +810,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Black Gold Edition",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/11.png",
+    image: "/product2/11.webp",
   },
   {
     id: 64,
@@ -822,7 +822,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Assorted Flavors",
     priceInr: 2000,
     mrpInr: 2800,
-    image: "/product2/12.png",
+    image: "/product2/12.webp",
   },
   {
     id: 65,
@@ -834,7 +834,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Fruit Edition",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/13.png",
+    image: "/product2/13.webp",
   },
   {
     id: 66,
@@ -846,7 +846,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Gold Edition",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/14.png",
+    image: "/product2/14.webp",
   },
   {
     id: 67,
@@ -858,7 +858,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Summer Edition",
     priceInr: 2500,
     mrpInr: 3300,
-    image: "/product2/15.png",
+    image: "/product2/15.webp",
   },
   {
     id: 68,
@@ -870,7 +870,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Neon Multi-Color",
     priceInr: 12500,
     mrpInr: 15000,
-    image: "/product2/16.png",
+    image: "/product2/16.webp",
   },
   {
     id: 69,
@@ -882,7 +882,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Moss Green",
     priceInr: 12500,
     mrpInr: 15000,
-    image: "/product2/17.png",
+    image: "/product2/17.webp",
   },
   {
     id: 70,
@@ -894,7 +894,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Stainless & Black Kit",
     priceInr: 4999,
     mrpInr: 6200,
-    image: "/product2/18.png",
+    image: "/product2/18.webp",
   },
   {
     id: 71,
@@ -906,7 +906,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Cubano Black Tobacco",
     priceInr: 3000,
     mrpInr: 3900,
-    image: "/product2/19.png",
+    image: "/product2/19.webp",
   },
   {
     id: 72,
@@ -918,7 +918,7 @@ const RAW_PRODUCTS: RawProductInput[] = [
     flavorOrVariant: "Cubano Black Tobacco Ice",
     priceInr: 3000,
     mrpInr: 3900,
-    image: "/product2/20.png",
+    image: "/product2/20.webp",
   },
 ];
 
