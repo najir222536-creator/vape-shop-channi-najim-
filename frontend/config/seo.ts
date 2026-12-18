@@ -9,7 +9,7 @@ export interface FaqItem {
   answer: string;
 }
 
-const DEFAULT_PRODUCTION_URL = "https://vapeshopinlucknow.com";
+const DEFAULT_PRODUCTION_URL = "https://www.vapeshopinlucknow.com";
 const RAW_SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.trim() || DEFAULT_PRODUCTION_URL;
 

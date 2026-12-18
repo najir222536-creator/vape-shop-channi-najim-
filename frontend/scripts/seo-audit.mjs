@@ -271,7 +271,8 @@ async function main() {
   try {
     const llmsRes = await fetchWithTimeout(`${url}/llms.txt`);
     const llmsText = await llmsRes.text();
-    if (llmsRes.status === 200 && llmsText.includes("https://vapeshopinlucknow.com")) {
+    const llmsOrigin = expectedOrigin || "https://www.vapeshopinlucknow.com";
+    if (llmsRes.status === 200 && llmsText.includes(llmsOrigin)) {
       record("PASS", "AI Search /llms.txt", "200 OK with structured storefront & hub context");
     } else {
       record("FAIL", "AI Search /llms.txt", `Status ${llmsRes.status}`);

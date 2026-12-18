@@ -2,7 +2,7 @@
 
 > Official storefront for 100% authentic, QR-verified disposable vapes, refillable pod systems, starter kits, coils, and imported nicotine salts in Chennai, Tamil Nadu, India.
 
-- Canonical Website: https://vapeshopinlucknow.com/
+- Canonical Website: https://www.vapeshopinlucknow.com/
 - Service City: Chennai, Tamil Nadu, India
 - Delivery Speed: 30–60 minutes same-day express courier dispatch
 - Packaging: Plain, unbranded, tamper-evident discreet packaging
@@ -10,11 +10,11 @@
 - Eligibility: Strictly for adults aged 21+ only
 
 ## Core Pages
-- Storefront & 72-Product Catalog: https://vapeshopinlucknow.com/
-- 23 Chennai Express Hubs & Pincodes: https://vapeshopinlucknow.com/locations
-- 20 Buying Guides & Device Reviews: https://vapeshopinlucknow.com/blog
-- Express WhatsApp Order & Support: https://vapeshopinlucknow.com/contact
-- XML Sitemap: https://vapeshopinlucknow.com/sitemap.xml
+- Storefront & 72-Product Catalog: https://www.vapeshopinlucknow.com/
+- 23 Chennai Express Hubs & Pincodes: https://www.vapeshopinlucknow.com/locations
+- 20 Buying Guides & Device Reviews: https://www.vapeshopinlucknow.com/blog
+- Express WhatsApp Order & Support: https://www.vapeshopinlucknow.com/contact
+- XML Sitemap: https://www.vapeshopinlucknow.com/sitemap.xml
 
 ## Product Categories
 - Disposable Vapes (Elf Bar, Lost Mary, iGET, Nasty Bolt, Bang Box, Geek Bar, Al Fakher, Yuoto, Arabisk)
